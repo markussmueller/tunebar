@@ -2,7 +2,7 @@
 
 A macOS menu bar app that saves the song playing in Apple Music to your favorites playlist, to this month's playlist, or to both, with one click.
 
-<img src="docs/menu.png" width="320" alt="The TuneBar menu: the playing song, an “Add to both playlists” button, and one row each for December 2026 and Favorites">
+<img src="docs/menu.png" width="392" alt="The TuneBar menu: the playing song, an “Add to both playlists” button, and one row each for December 2026, Favorites and Christmas 2026">
 
 I keep one playlist per month ("December 2026") next to one long list of favorites. Adding a song to both in Music takes several clicks and a look at the screen. TuneBar makes it one click or ⌘B, creates the month's playlist when a new month starts, and tells you when the song is already there.
 
@@ -103,6 +103,7 @@ How it is put together:
 - `Sources/TuneBarModel.swift` coordinates reads and saves: reads never block a click, saves never overlap, and a result is shown until you have seen it.
 - `Sources/TuneBarMenu.swift` and `OptionsPage.swift` are the SwiftUI menu.
 - `Tools/TuneBarProbe` drives the real save path from the command line for live checks. It saves for real.
+- `TuneBar.app/Contents/MacOS/TuneBar --demo` shows a made-up song and never talks to Music; add `--screenshot` to open the menu for a few seconds. The picture above was taken that way.
 
 TuneBar uses only Apple's frameworks and has no third-party code or assets. The icons are SF Symbols, drawn by macOS at run time.
 
