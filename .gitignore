@@ -1,0 +1,9 @@
+.build/
+.swiftpm/
+*.zip
+.claude/
+.DS_Store
+*.log
+node_modules/
+dist/
+build.env
